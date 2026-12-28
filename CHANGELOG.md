@@ -1,6 +1,10 @@
 ### next
 
-* Added Ruby 4.1 support (#30)
+* TODO: Replace this bullet point with an actual description of a change.
+
+### 4.12.0 (28 December 2026)
+
+* Added Ruby 4.1 support ([#30](https://github.com/hausgold/conversejs/pull/30))
 
 ### 4.11.0 (28 September 2026)
 
